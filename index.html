@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explora el Mundo | Agencia de Viajes Premium</title>
+    <meta name="description" content="Reserva los mejores paquetes de viajes internacionales. Ofertas exclusivas en cruceros, playas y tours culturales. ¡Contáctanos por WhatsApp!">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #0056b3;
+            --secondary-color: #ffc107;
+            --dark-color: #1a1a1a;
+            --light-color: #f8f9fa;
+            --whatsapp-color: #25d366;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-color);
+            background-color: #fff;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Montserrat', sans-serif;
+            text-transform: uppercase;
+        }
+
+        /* Header & Nav */
+        header {
+            background: #fff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 1rem;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .btn-cta {
+            background: var(--secondary-color);
+            color: var(--dark-color);
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+
+        .btn-cta:hover {
+            transform: scale(1.05);
+        }
+
+        /* Packages Grid */
+        .packages {
+            padding: 5rem 5%;
+            background: var(--light-color);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .price {
+            color: var(--primary-color);
+            font-size: 1.25rem;
+            font-weight: bold;
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: var(--whatsapp-color);
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+            z-index: 100;
+            padding: 12px 25px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #128c7e;
+            transform: scale(1.1);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-color);
+            color: white;
+            text-align: center;
+            padding: 3rem 0;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">VIAJES ELITE</div>
+        <nav>
+            <a href="#paquetes" style="text-decoration: none; color: var(--primary-color); font-weight: bold;">Ver Paquetes</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Tu Próxima Aventura Comienza Aquí</h1>
+        <p style="font-size: 1.2rem; margin-bottom: 2rem;">Experiencias personalizadas en los destinos más exóticos del mundo.</p>
+        <a href="#paquetes" class="btn-cta">DESCUBRE DESTINOS</a>
+    </section>
+
+    <section id="paquetes" class="packages">
+        <div class="section-title">
+            <h2>Paquetes Exclusivos</h2>
+            <p>Seleccionados para los viajeros más exigentes</p>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=600&q=80" alt="Maldivas">
+                <div class="card-content">
+                    <h3>Maldivas Relax</h3>
+                    <p>7 días de lujo total en villas sobre el agua con todo incluido.</p>
+                    <p class="price">Desde $1,299 USD</p>
+                    <br>
+                    <a href="https://wa.me/1234567890" class="btn-cta" style="display: block; text-align: center; padding: 0.5rem;">Reservar</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=600&q=80" alt="Japón">
+                <div class="card-content">
+                    <h3>Japón Ancestral</h3>
+                    <p>Tour por Tokyo, Kyoto y Osaka con guía privado en español.</p>
+                    <p class="price">Desde $2,450 USD</p>
+                    <br>
+                    <a href="https://wa.me/1234567890" class="btn-cta" style="display: block; text-align: center; padding: 0.5rem;">Reservar</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=600&q=80" alt="Francia">
+                <div class="card-content">
+                    <h3>Europa Clásica</h3>
+                    <p>Visita París, Londres y Roma en un circuito inolvidable de 15 días.</p>
+                    <p class="price">Desde $1,800 USD</p>
+                    <br>
+                    <a href="https://wa.me/1234567890" class="btn-cta" style="display: block; text-align: center; padding: 0.5rem;">Reservar</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=600&q=80" alt="Safari">
+                <div class="card-content">
+                    <h3>Safari en Kenia</h3>
+                    <p>Aventura salvaje con alojamiento en eco-lodges de primera clase.</p>
+                    <p class="price">Desde $3,100 USD</p>
+                    <br>
+                    <a href="https://wa.me/1234567890" class="btn-cta" style="display: block; text-align: center; padding: 0.5rem;">Reservar</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=600&q=80" alt="Islandia">
+                <div class="card-content">
+                    <h3>Luces del Norte</h3>
+                    <p>Expedición fotográfica en Islandia para ver las Auroras Boreales.</p>
+                    <p class="price">Desde $2,100 USD</p>
+                    <br>
+                    <a href="https://wa.me/1234567890" class="btn-cta" style="display: block; text-align: center; padding: 0.5rem;">Reservar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank">
+        <span>¿Dudas? Chat vía WhatsApp</span>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Viajes Elite - Todos los derechos reservados.</p>
+        <p>Agencia de Viajes Certificada | Contacto: info@viajeselite.com</p>
+    </footer>
+
+</body>
+</html>
